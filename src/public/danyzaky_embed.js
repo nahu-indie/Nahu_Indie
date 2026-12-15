@@ -4,4 +4,4 @@
  * or hosted as an external embed URL.
  */
 
-export const EMBED_HTML_URL = "https://saibharath548.github.io/ishunani_indie/";
+export const EMBED_HTML_URL = "https://saibharath548.github.io/nahu_indie/";
