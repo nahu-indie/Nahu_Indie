@@ -4,7 +4,7 @@
  */
 
 export const PROFILE_DATA = {
-  name: "Ishu Nani",
+  name: "Nahu Indie",
   role: "Game Programmer | Unity",
   avatar: "./Pics/My%20Pic_2.jpeg",
   location: "India",
@@ -17,7 +17,7 @@ export const PROFILE_DATA = {
   ],
   socials: [
     { name: "GitHub", url: "https://github.com/Saibharath548" },
-    { name: "Email", url: "mailto:hello@ishunani.dev" }
+    { name: "Email", url: "mailto:kattavsbharath2004@gmail.com" }
   ]
 };
 
